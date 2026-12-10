@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-OPEN_WSEMS-0D9488?style=for-the-badge)](https://wsems-9ef5f.web.app)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-OPEN_WSEMS-0D9488?style=for-the-badge)](https://wsems-uok.web.app/)
 ![Built with](https://img.shields.io/badge/BUILT_WITH-FLUTTER_WEB-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Backend](https://img.shields.io/badge/BACKEND-FIREBASE-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Roles](https://img.shields.io/badge/ROLES-STUDENT_%2B_ADMIN-0D9488?style=for-the-badge)
@@ -12,9 +12,9 @@
 
 ### No more missing events because they were buried in a WhatsApp group. 🎓
 
-Every event on campus in one place. Students find and join them, admins run them.
+*Discover. Participate. Lead.*
 
-**[▶ Open the live site](https://wsems-9ef5f.web.app)**
+**[▶ Open the live site](https://wsems-uok.web.app/)** (best on your phone)
 
 </div>
 
@@ -38,10 +38,11 @@ University events get posted across WhatsApp groups, Instagram stories and physi
 |---|---|---|
 | 🔐 | **Role-based access** | Students and admins each get their own screens, and protected routes keep them apart. |
 | 📅 | **Real-time event feed** | Events appear as soon as an admin adds them, with type, price and attendance counts. |
-| 🏷️ | **"New" and "Coming Soon" tags** | Fresh events get a ribbon, and events without a date are marked clearly. |
+| 🏷️ | **"New" and "Coming Soon" ribbons** | Fresh events get a ribbon, and events without a date are marked clearly. |
 | 🏫 | **Department filter** | Type-ahead search to find events from any department. |
 | ✅ | **One-tap attendance** | Press "I'm Attending" on an event and the count goes up. |
 | 🔖 | **My Events** | Everything a student has signed up for, in one list. |
+| 📝 | **Event form** | Admins set the title, description, location, department, category, free or paid, and a date and time (or switch on "Coming Soon"). |
 | 🗂️ | **Event management** | Admins create, edit and delete events. |
 | 📊 | **Live dashboard** | Total events, attending, upcoming and paid events at a glance. |
 | 👤 | **User management** | Admins can see every registered user and their role. |
@@ -67,34 +68,21 @@ University events get posted across WhatsApp groups, Instagram stories and physi
 
 ## 🖼️ The Tour
 
-*Captured in a desktop browser.*
-
-### Sign in
-
-<div align="center">
-
-<img src="docs/login.png" width="720" alt="Sign in screen"/>
-
-</div>
+*Captured on a phone.*
 
 ### 🎓 Student view
 
 <div align="center">
 
-| Events feed | Find a department |
-|:---:|:---:|
-| <img src="docs/student-events.png" width="440"/> | <img src="docs/department-search.png" width="440"/> |
-| **New badges, price and type tags, attendance counts** | **Type-ahead department search** |
+| Sign in | Events feed | Find a department |
+|:---:|:---:|:---:|
+| <img src="docs/login.png" width="230"/> | <img src="docs/student-events.png" width="230"/> | <img src="docs/department-search.png" width="230"/> |
+| **Sign in or register** | **New ribbons, price and type tags, attendance counts** | **Type-ahead department search** |
 
-| Filtered events | Event details |
-|:---:|:---:|
-| <img src="docs/department-filter.png" width="440"/> | <img src="docs/event-details.png" width="440"/> |
-| **A "Coming Soon" event in one department** | **Date, time, location, and "I'm Attending"** |
-
-| My Events |
-|:---:|
-| <img src="docs/my-events.png" width="440"/> |
-| **Everything a student has signed up for** |
+| Filtered events | My Events | Profile |
+|:---:|:---:|:---:|
+| <img src="docs/department-filter.png" width="230"/> | <img src="docs/my-events.png" width="230"/> | <img src="docs/profile.png" width="230"/> |
+| **A "Coming Soon" event in one department** | **Everything a student signed up for** | **Role badge and logout** |
 
 </div>
 
@@ -102,10 +90,10 @@ University events get posted across WhatsApp groups, Instagram stories and physi
 
 <div align="center">
 
-| Manage events | Live dashboard |
-|:---:|:---:|
-| <img src="docs/admin-events.png" width="440"/> | <img src="docs/admin-dashboard.png" width="440"/> |
-| **Edit, delete, or add a new event** | **Events, attending, upcoming and paid at a glance** |
+| Manage events | Create an event | Live dashboard |
+|:---:|:---:|:---:|
+| <img src="docs/admin-events.png" width="230"/> | <img src="docs/create-event.png" width="230"/> | <img src="docs/admin-dashboard.png" width="230"/> |
+| **Edit, delete, or add a new event** | **Department, category, free or paid, Coming Soon** | **Events, attending, upcoming and paid at a glance** |
 
 </div>
 
@@ -126,9 +114,9 @@ University events get posted across WhatsApp groups, Instagram stories and physi
 
 ## 🚧 Honest limits
 
+- 📱 **Phone-first design.** On a large desktop screen the layout stretches wide and looks less polished.
 - 🎟️ **"Attending" is not ticketing.** Tapping it counts you in. There's no online payment, and paid event tickets are bought onsite.
 - 🏫 **Built for one university.** The departments and look are University of Karachi's.
-- 🖥️ **Screenshots are from a desktop browser.**
 - 🎓 **A course project.** It has not been used by real organizers at scale.
 
 <!-- Add anything else that is true, for example: how your Firestore security rules limit who can read or write. -->
@@ -174,6 +162,7 @@ flutter run -d chrome
 
 ## 🗺️ Next steps
 
+- [ ] A better layout for large desktop screens
 - [ ] Online payment for paid events
 - [ ] Reminders for events you're attending
 - [ ] An organizer role between student and admin
